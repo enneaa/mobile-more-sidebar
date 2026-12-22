@@ -1,0 +1,16 @@
+{
+    "dockTitle": "More",
+    "openMoreSidebar": "Open the More sidebar",
+    "dockFile": "File tree",
+    "dockSearch": "Search",
+    "dockOutline": "Outline",
+    "dockBookmark": "Bookmarks",
+    "dockTag": "Tags",
+    "dockBacklink": "Backlinks",
+    "dockInbox": "Inbox",
+    "dockGraph": "Graph",
+    "msgUnavailable": "The mobile More page is unavailable right now",
+    "msgLoading": "Loading the mobile More page…",
+    "msgUnsupported": "This feature is not available on the current frontend",
+    "msgFailed": "Failed to run this entry, please try again"
+}

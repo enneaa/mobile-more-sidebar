@@ -1,0 +1,16 @@
+{
+    "dockTitle": "更多",
+    "openMoreSidebar": "打开「更多」侧栏",
+    "dockFile": "文档树",
+    "dockSearch": "搜索",
+    "dockOutline": "大纲",
+    "dockBookmark": "书签",
+    "dockTag": "标签",
+    "dockBacklink": "反向链接",
+    "dockInbox": "收集箱",
+    "dockGraph": "关系图",
+    "msgUnavailable": "未找到移动端「更多」页面，暂时无法显示",
+    "msgLoading": "正在加载移动端「更多」页面…",
+    "msgUnsupported": "当前端不支持该功能",
+    "msgFailed": "执行该条目失败，请重试"
+}

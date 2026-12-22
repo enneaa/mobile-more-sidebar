@@ -1,0 +1,36 @@
+{
+  "name": "mobile-more-sidebar",
+  "author": "enneaa",
+  "version": "0.2.3",
+  "minAppVersion": "3.9.0",
+  "backends": [
+    "all"
+  ],
+  "frontends": [
+    "desktop",
+    "browser-desktop",
+    "mobile",
+    "browser-mobile"
+  ],
+  "displayName": {
+    "default": "More Sidebar",
+    "zh-CN": "更多侧栏"
+  },
+  "description": {
+    "default": "Shows the mobile More page inside the sidebar, and adds a command to open it. Works in the desktop app, the mobile app and the browser frontends (including Docker deployments).",
+    "zh-CN": "在侧栏中显示移动端「更多」页面，并提供打开该侧栏的命令。支持桌面端、移动端与浏览器前端（含 Docker 部署）。"
+  },
+  "readme": {
+    "default": "README.md",
+    "zh-CN": "README.md"
+  },
+  "keywords": [
+    "sidebar",
+    "more",
+    "command",
+    "docker",
+    "侧栏",
+    "命令"
+  ],
+  "url": "https://github.com/enneaa/mobile-more-sidebar"
+}
